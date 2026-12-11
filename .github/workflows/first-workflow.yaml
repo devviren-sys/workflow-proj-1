@@ -22,5 +22,3 @@ jobs:
     steps:
       - name: echo a string
         run: echo "hellow world from Dependent Job"
-      - name: Error Step
-        run: do nothing
