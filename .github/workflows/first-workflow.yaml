@@ -18,9 +18,9 @@ jobs:
         run: sw_vers
   dependent-job:
     needs: [run-shell-commands]
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     steps:
       - name: echo a string
-        run: Write-output "hellow world from Windows"
+        run: echo "hellow world from Dependent Job"
       - name: Error Step
-        run: exit 1
+        run: do nothing
