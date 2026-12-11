@@ -1,0 +1,24 @@
+name: working-dir-shells
+on: [push]
+jobs:
+  display-working-dir-info  :
+    runs-on: ubuntu-latest
+    steps:
+      - name: display working directory & List files
+        run: |
+          pwd
+          ls -la
+          echo ${GITHUB_WORKSPACE}
+          echo ${GITHUB_REPOSITORY}
+          echo ${GITHUB_SHA}
+
+  display-working-dir-info-windows:
+    runs-on: windows-latest
+    steps:
+      - name: display working directory & List files
+        run: |
+          pwd
+          Get-ChildItem
+          echo $env:GITHUB_WORKSPACE
+          echo $env:GITHUB_REPOSITORY
+          echo $env:GITHUB_SHA
