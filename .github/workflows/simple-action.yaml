@@ -7,7 +7,7 @@ jobs:
         steps:
             - name: Simple JS Action
               id: greet
-              uses: actions/hello-world-javascript@4b96954506b0dd2b3bdf717bd5464fcef6e17f17
+              uses: actions/hello-world-javascript-action@4b96954506b0dd2b3bdf717bd5464fcef6e17f17
               with:
                   who-to-greet: "Mona the Octocat"
             - name: Log greeting Time
